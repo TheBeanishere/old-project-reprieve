@@ -1,0 +1,6 @@
+image_angle = irandom_range(0, 359)
+image_xscale = random_range(0.05, 1.4)
+image_yscale = random_range(0.05, 1.4)
+anglechange = irandom_range(-5, 5)
+spdY = irandom_range(-20, -5)
+spdX = irandom_range(-25, 25)

@@ -1,0 +1,5 @@
+draw_self()
+draw_set_alpha(0.35)
+draw_set_colour(#f2ce18)
+draw_rectangle(bbox_left, bbox_bottom, bbox_right, bbox_top, false)
+draw_reset()

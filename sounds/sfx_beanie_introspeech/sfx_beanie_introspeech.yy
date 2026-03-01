@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_beanie_introspeech",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":93.93751,
+  "exportDir":"",
+  "name":"sfx_beanie_introspeech",
+  "parent":{
+    "name":"beanie",
+    "path":"folders/Sounds/beanie.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_beanie_introspeech.wav",
+  "volume":1.0,
+}

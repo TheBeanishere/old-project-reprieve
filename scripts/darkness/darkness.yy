@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"darkness",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"darkness",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

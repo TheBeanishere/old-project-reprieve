@@ -1,0 +1,7 @@
+draw_self()
+draw_set_halign(fa_center)
+draw_text(x, bbox_bottom + 8, string(myai))
+var _nh = string_height(name)
+draw_set_colour(mycolour)
+draw_text(x, bbox_top-_nh, name)
+draw_reset()
